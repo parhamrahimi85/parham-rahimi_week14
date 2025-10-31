@@ -1,0 +1,47 @@
+.sidebar {
+  width: 20%;
+  height: 100%;
+  background-color: #fff;
+  border: 1px solid #eaeaea;
+  padding: 25px;
+  border-radius: 30px;
+}
+
+.sidebar h2 {
+  color: #3d3d3d;
+  font-size: 1.5rem;
+  padding-bottom: 25px;
+}
+
+.menu_items {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  margin: 0 7px;
+  border: 1px solid #eaeaea;
+  border-radius: 18px;
+}
+
+.menu_items button {
+  width: 100%;
+  display: block;
+  background: none;
+  cursor: pointer;
+  color: rgb(33, 33, 33);
+  border: none;
+  font-size: 1.1rem;
+  transition: all 0.2s ease-in-out;
+  padding: 6px 12px;
+  text-align: left;
+  border-radius: 3px;
+}
+
+.menu_items button:hover {
+  transform: translateY(-1px);
+}
+
+.menu_items button.active {
+  background-color: #2646ff;
+  color: white;
+
+}

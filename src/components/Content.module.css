@@ -1,0 +1,12 @@
+.content {
+  height: 80%;
+  background-color: #fff;
+  border: 1px solid #eaeaea;
+  padding: 25px;
+  overflow-y: auto;
+  border-radius: 30px;
+}
+
+.content::-webkit-scrollbar {
+  display: none;
+}
